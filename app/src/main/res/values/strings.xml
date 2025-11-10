@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">ClimaFácil</string>
+  <string name="google_maps_key">COLOQUE_SUA_CHAVE_DO_GOOGLE_MAPS_AQUI</string>
+</resources>

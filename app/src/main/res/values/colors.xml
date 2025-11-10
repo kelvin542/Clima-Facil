@@ -1,0 +1,9 @@
+<resources>
+  <color name="md_bg">#FFFFFF</color>
+  <color name="md_surface">#F2F3F5</color>
+  <color name="md_primary">#3F51B5</color>
+  <color name="md_primary_dark">#303F9F</color>
+  <color name="md_accent">#FF4081</color>
+  <color name="md_text">#222222</color>
+  <color name="md_subtext">#666666</color>
+</resources>

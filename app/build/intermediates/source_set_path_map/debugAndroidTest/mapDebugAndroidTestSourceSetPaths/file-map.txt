@@ -1,0 +1,4 @@
+com.seuapp.climafacil.test.app-androidTest-0 C:\Users\Kelvin\Downloads\ClimaFacil_Fixed\app\build\generated\res\resValues\androidTest\debug
+com.seuapp.climafacil.test.app-mergeDebugAndroidTestResources-1 C:\Users\Kelvin\Downloads\ClimaFacil_Fixed\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.seuapp.climafacil.test.app-mergeDebugAndroidTestResources-2 C:\Users\Kelvin\Downloads\ClimaFacil_Fixed\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.seuapp.climafacil.test.app-debugAndroidTest-3 C:\Users\Kelvin\Downloads\ClimaFacil_Fixed\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

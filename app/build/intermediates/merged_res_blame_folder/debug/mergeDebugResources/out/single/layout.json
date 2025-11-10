@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.seuapp.climafacil.app-mergeDebugResources-35:/layout/activity_sobre.xml",
+        "source": "com.seuapp.climafacil.app-main-38:/layout/activity_sobre.xml"
+    },
+    {
+        "merged": "com.seuapp.climafacil.app-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "com.seuapp.climafacil.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.seuapp.climafacil.app-mergeDebugResources-35:/layout/activity_start.xml",
+        "source": "com.seuapp.climafacil.app-main-38:/layout/activity_start.xml"
+    },
+    {
+        "merged": "com.seuapp.climafacil.app-mergeDebugResources-35:/layout/item_weather.xml",
+        "source": "com.seuapp.climafacil.app-main-38:/layout/item_weather.xml"
+    },
+    {
+        "merged": "com.seuapp.climafacil.app-mergeDebugResources-35:/layout/fragment_weather_list.xml",
+        "source": "com.seuapp.climafacil.app-main-38:/layout/fragment_weather_list.xml"
+    },
+    {
+        "merged": "com.seuapp.climafacil.app-mergeDebugResources-35:/layout/fragment_map.xml",
+        "source": "com.seuapp.climafacil.app-main-38:/layout/fragment_map.xml"
+    }
+]
